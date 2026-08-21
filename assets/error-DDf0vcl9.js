@@ -1,0 +1,1 @@
+import{r as e}from"./framework-CXnKph_e.js";var t=e();function n({reset:e}){return(0,t.jsxs)(`main`,{className:`fatal-error`,children:[(0,t.jsx)(`h1`,{children:`잠시 멈췄어요.`}),(0,t.jsx)(`p`,{children:`학생이 입력한 내용은 어디에도 전송되지 않았어요. 다시 시작해 주세요.`}),(0,t.jsx)(`button`,{className:`primary-button`,type:`button`,onClick:e,children:`다시 시작`})]})}export{n as default};
